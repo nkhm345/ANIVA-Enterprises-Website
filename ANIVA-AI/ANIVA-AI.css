@@ -57,7 +57,27 @@
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
+/* Valora is the main heading; Valora+ is a part of it */
+.valora .valora-plus h3 { font-size: 28px; letter-spacing: 1px; margin-bottom: 10px; }
+
+.valora .valora-plus h3 span { font-size: 15px; }
+
+.valora .valora-plus .valora-lede { font-size: 17px; }
+
 .vp-points { margin-top: 24px; }
+
+.valora .vp-choose {
+  max-width: 760px;
+  margin: 36px auto 0;
+  padding: 14px 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 165, 0, 0.45);
+  border-radius: 6px;
+}
+
+.vp-choose a { color: white; text-decoration: underline; }
+
+.vp-choose a:hover { color: orange; }
 
 @media (min-width: 992px) {
   .vp-points { display: flex; }
